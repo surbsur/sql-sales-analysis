@@ -8,10 +8,10 @@ from 37 countries, covering the period 2010–2011. The goal is to extract
 actionable business insights using SQL queries and Python automation.
 
 ## Key Findings
-- Total revenue: £8.9 million across 18,532 orders
+- Total revenue: $8.9 million across 18,532 orders
 - UK accounts for 82% of revenue; Germany and Netherlands are key growth markets
-- Revenue peaked in November 2011 (£1.16M) showing strong seasonal trends
-- Top customer generated £280,000 in revenue across 73 orders
+- Revenue peaked in November 2011 ($1.16M) showing strong seasonal trends
+- Top customer generated $280,000 in revenue across 73 orders
 
 ## Tech Stack
 - **Python** — pandas, SQLAlchemy, matplotlib
